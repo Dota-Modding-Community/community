@@ -36,7 +36,7 @@
   {
     "name": "Wiki Browser",
     "type": "plugin",
-    "repo": "https://github.com/Egezenn/minifiy-wiki-browser",
+    "repo": "https://github.com/Egezenn/minify-wiki-browser",
     "manifest": "https://raw.githubusercontent.com/Egezenn/minify-wiki-browser/main/src/manifest.json",
     "notes": "",
     "preview": "https://raw.githubusercontent.com/Egezenn/minify-wiki-browser/main/preview.png",
